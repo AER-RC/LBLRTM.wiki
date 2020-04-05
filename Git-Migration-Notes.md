@@ -28,3 +28,5 @@ build docs  src
 note I was testing this with AER's Gitlab server, which I wanted to do before pushing to GitHub.
 
 * my intention was actually not to push the tags to GitHub, anyway. with RRTMG, we are only posting releases starting with the first GitHub release, and i plan to do the same with LBLRTM and other RC models. this approach looks like it'll save some space.
+
+* `run_examples` are currently not available but will be eventually, perhaps in the form of a Jupyter Notebook to help end users with running the model
