@@ -68,3 +68,5 @@ run_examples
 ```
 
 * `run_examples` are currently not available but will be eventually, perhaps in the form of a Jupyter Notebook to help end users with running the model
+
+* [removing directories from history](https://stackoverflow.com/questions/10067848/remove-folder-and-its-contents-from-git-githubs-history)
