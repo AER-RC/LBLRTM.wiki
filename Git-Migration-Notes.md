@@ -55,6 +55,16 @@ Switched to branch 'ABSCO'
 
 * i've removed the `docs/FAQ_LBLRTM.doc` from version control. we can still edit that locally (think: local version), then upload the PDF, which shows up nicely in the web interface. this will suffice into i convert everything to Markdown
 
+```
+ 2121  git filter-branch --tree-filter "rm FAQ_LBLRTM.doc" --prune-empty HEAD
+ 2123  git rm docs/FAQ_LBLRTM.doc 
+ 2127  git for-each-ref --format="%(refname)" refs/original/ | xargs -n 1 git update-ref -d
+ 2131  echo "*.doc" >> .gitignore 
+ 2135  git commit -a -m 'removed FAQ MS Word doc from history'
+ 2136  git gc
+ 2137  git push origin master --force
+```
+
 * my intention was actually not to push the tags to GitHub, anyway. with RRTMG, we are only posting releases starting with the first GitHub release, and i plan to do the same with LBLRTM and other RC models. this approach looks like it'll save some space. because of this plan, i did not include tags or branches in the migration:
 
 ```
