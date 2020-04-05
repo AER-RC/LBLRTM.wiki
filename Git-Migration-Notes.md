@@ -1,0 +1,30 @@
+* i thought the `run_examples` were taking up too much disk space for a code repository, but it turns out that the tags were the majority of the repository space. Without `run_examples` or tags:
+
+```
+% git clone git@lex-gitlab.aer.com:RC/LBLRTM2.git
+Cloning into 'LBLRTM2'...
+% cd LBLRTM2/
+% ls
+build docs  src
+% du -hs
+ 16M	.
+```
+
+that's acceptable, probably. with tags:
+
+```
+% ls
+build docs  src
+% du -hs
+458M	.
+% du -hs */
+ 36K	build/
+4.8M	docs/
+5.3M	src/
+% du -hs .git/
+448M	.git/
+```
+
+note I was testing this with AER's Gitlab server, which I wanted to do before pushing to GitHub.
+
+* my intention was actually not to push the tags to GitHub, anyway. with RRTMG, we are only posting releases starting with the first GitHub release, and i plan to do the same with LBLRTM and other RC models. this approach looks like it'll save some space.
