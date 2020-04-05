@@ -27,6 +27,18 @@ build docs  src
 
 note I was testing this with AER's Gitlab server, which I wanted to do before pushing to GitHub.
 
+* mm....`run_examples` are still pretty big:
+
+```
+% svn2git https://svn.aer.com/svn/aer/project/RD/LBLRTM/ --authors authors-lblrtm.txt --no-minimize-url
+% du -hs */ .git
+40K	build/
+4.9M	docs/
+157M	run_examples/
+5.3M	src/
+542M	.git
+```
+
 * my intention was actually not to push the tags to GitHub, anyway. with RRTMG, we are only posting releases starting with the first GitHub release, and i plan to do the same with LBLRTM and other RC models. this approach looks like it'll save some space. because of this plan, i did not include tags or branches in the migration:
 
 ```
