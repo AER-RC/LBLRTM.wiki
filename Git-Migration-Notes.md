@@ -39,6 +39,22 @@ note I was testing this with AER's Gitlab server, which I wanted to do before pu
 542M	.git
 ```
 
+* just to be safe, i saved the `ABSCO` tag as a release and a branch (locally):
+
+```
+% git remote -v
+origin	git@github.com:AER-RC/LBLRTM.git (fetch)
+origin	git@github.com:AER-RC/LBLRTM.git (push)
+% pwd
+/Users/rpernak/Work/LBLRTM
+% git branch ABSCO
+% git checkout ABSCO
+Switched to branch 'ABSCO'
+% git push -u origin ABSCO
+```
+
+* i've removed the `docs/FAQ_LBLRTM.doc` from version control. we can still edit that locally (think: local version), then upload the PDF, which shows up nicely in the web interface. this will suffice into i convert everything to Markdown
+
 * my intention was actually not to push the tags to GitHub, anyway. with RRTMG, we are only posting releases starting with the first GitHub release, and i plan to do the same with LBLRTM and other RC models. this approach looks like it'll save some space. because of this plan, i did not include tags or branches in the migration:
 
 ```
@@ -65,6 +81,14 @@ vpayne = vpayne <vpayne>
 run_examples
 
 % svn2git https://svn.aer.com/svn/aer/project/RD/LBLRTM/trunk --authors authors-lblrtm.txt --no-minimize-url
+% git filter-branch --tree-filter "rm -rf run_examples" --prune-empty HEAD
+% git for-each-ref --format="%(refname)" refs/original/ | xargs -n 1 git update-ref -d
+% git gc
+% foreach TAG ( `git tag` )
+foreach> git tag -d $TAG
+foreach> end
+% git push --all origin
+% git push --tags origin
 ```
 
 * `run_examples` are currently not available but will be eventually, perhaps in the form of a Jupyter Notebook to help end users with running the model
