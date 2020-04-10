@@ -104,3 +104,7 @@ foreach> end
 * `run_examples` are currently not available but will be eventually, perhaps in the form of a Jupyter Notebook to help end users with running the model
 
 * [removing directories from history](https://stackoverflow.com/questions/10067848/remove-folder-and-its-contents-from-git-githubs-history)
+
+* first migrated [aer_rt_utils](https://github.com/AER-RC/aer_rt_utils) to GitHub, then added as a submodule (see `README.md`. then pushed LBLRTM from AER Gitlab to GitHub.
+  * this required a `--force` because the ABSCO release had its own `aer_rt_utils` and included the `FAQ_LBLRTM.doc` i removed
+  * to checkout the ABSCO branch or release, one has to `rm -rf aer_rt_utils`, then `git checkout absco` or `git checkout tags/absco`, respectively. this is because `aer_rt_utils` was not a submodule with this release
