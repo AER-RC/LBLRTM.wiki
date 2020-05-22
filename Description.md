@@ -2,7 +2,7 @@
 
 LBLRTM (Line-By-Line Radiative Transfer Model) is an accurate line-by-line model that is efficient and highly flexible. LBLRTM attributes provide spectral radiance calculations with accuracies consistent with the measurements against which they are validated and with computational times that greatly facilitate the application of the line-by-line approach to current radiative transfer applications.  LBLRTM's heritage is in FASCODE [Clough *et al.*, 1981, 1992].
 
-LBLRTM inputs are obtained by running the [LNFL](http://rtweb.aer.com/lnfl_description.html) program with a [line file database](http://rtweb.aer.com/line_param_description.html) for the spectral lines and cross sections for the heavy molecules.  LBLRTM solar inputs are obtained by running the [solar source function](http://rtweb.aer.com/solar_description.html) program.
+LBLRTM inputs are obtained by running the [LNFL](https://github.com/AER-RC/LNFL) program with a [line file database](https://zenodo.org/record/3837550) for the spectral lines and cross sections for the heavy molecules.  LBLRTM solar inputs are obtained by running the [solar source function](http://rtweb.aer.com/solar_description.html) program.
 
 ## Important LBLRTM Attributes
 
