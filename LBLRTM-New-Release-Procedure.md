@@ -43,7 +43,7 @@ git checkout v12.10
 ```
 mkdir lblrtm_v12.10
 cd lblrtm_v12.10
-wget --output-document lblrtm_v12.10.tar.gz https://github.com/AER-RC/LBLRTM/archive/v12.9.tar.gz
+wget --output-document lblrtm_v12.10.tar.gz https://github.com/AER-RC/LBLRTM/archive/v12.10.tar.gz
 tar xvf lblrtm_v12.10.tar.gz
 mv LBLRTM-12.10/ lblrtm
 ```
