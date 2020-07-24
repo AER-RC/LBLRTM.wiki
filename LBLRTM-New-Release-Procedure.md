@@ -48,7 +48,7 @@ tar xvf lblrtm_v12.10.tar.gz
 mv LBLRTM-12.10/ lblrtm
 ```
 
-8. pull release into local version
+8. pull release into local version (automated every Sunday evening)
 
 ```
 cd /nas/project/rc/rc1/lblrtm_local_version
