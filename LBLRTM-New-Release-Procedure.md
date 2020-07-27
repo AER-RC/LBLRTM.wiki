@@ -4,6 +4,7 @@ For the purposes of this documentation, the assumed LBLRTM release version is v1
 
 ```
 git clone --recursive git@github.com:AER-RC/LBLRTM.git
+cd LBLRTM
 git branch v12.10
 git checkout v12.10
 ... (copy over modified files)
@@ -17,6 +18,7 @@ Alternatively, commit and push new code to master branch:
 
 ```
 git clone --recursive git@github.com:AER-RC/LBLRTM.git
+cd LBLRTM
 ... (copy over modified files)
 git commit -a -m 'code changes for LBLRTM v12.10'
 git push origin master
@@ -32,8 +34,11 @@ git push origin master
 
 ```
 git clone --recursive git@github.com:AER-RC/mt-ckd.git
-cd LBLRTM
+cd mt-ckd/LBLRTM
 git checkout v12.10
+git commit -a -m 'updated LBL to v12.10'
+cd ..
+git commit LBLRTM 'updated LBLRTM submodule'
 ```
 
 6. GitHub package (Docker image, is the option for new packages not available anymore??)
@@ -55,4 +60,15 @@ cd /nas/project/rc/rc1/lblrtm_local_version
 git pull
 ```
 
+The R&C group does **not** have write permissions to this directory or its subdirectories. This clone is **not** intended for development and is only available for reference and common builds of the models (see the next step). Currently, only @pernak18 has writer permissions in the directory, and a `cron` job automates the update every Sunday at midnight.
+
 9. build local version (automated every Sunday evening)
+
+Pre-built executable can be helpful to the R&C group so users can just use their paths on AER Linux servers rather than building their own. These are called the "local versions." This step is automated every Sunday at midnight, but to manually perform it:
+
+```
+/nas/ASR/rpernak/RC_releases/local_version_update/SVN_co_local.csh update >& /nas/ASR/rpernak/RC_releases/local_version_update/log_temp.txt
+mv "/nas/ASR/rpernak/RC_releases/local_version_update/log_SVN_co_local_"`date -u +%Y``date -u +%m``date -u +%d`".txt" /nas/ASR/rpernak/RC_releases/local_version_update/local_version_update_logs
+```
+
+`pgf90` must be in the user path for these builds to work, since Linux executables are compiled with the PGI FORTRAN compiler.
