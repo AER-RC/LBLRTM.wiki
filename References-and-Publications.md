@@ -3,7 +3,7 @@
 * Clough, S.A., M.J. Iacono, and J.-L. Moncet, Line-by-line calculation of atmospheric fluxes and cooling rates:Application to water vapor. _J. Geophys. Res._, **97**, 15761-15785, 1992.
 
 # Line Parameter References
-* Please see our [AER Line Parameter References](http://rtweb.aer.com/line_param_ref_pub.html) page.
+* Please see our [AER Line Parameter References](https://github.com/AER-RC/AER_Line_File/wiki/References-and-Publications) page.
 
 # Ground-based Validation References
 * Mlawer, E. J., D. D. Turner, S. N. Paine, L. Palchetti, G. Bianchini, V. H. Payne, K. E. Cady-Pereira, R .L. Pernak, M. J. Alvarado, D. Gombos, J. S. Delamere, M. G. Mlynczak, and J. C. Mast, Analysis of water vapor absorption in the far-infrared and submillimeter regions using surface radiometric measurements from extremely dry locations, _J. Geophys. Res._, **124**, 8134-8160, doi:10.1029/2018JD029508, 2019
