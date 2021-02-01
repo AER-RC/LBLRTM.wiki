@@ -22,4 +22,4 @@ LBLRTM inputs are obtained by running the [LNFL](https://github.com/AER-RC/LNFL)
 * FFT instrument function with a choice of 9 apodization functions
 * Includes a realistic spectral sea surface emissivity model in the infrared [Masuda, _et. al._, 1988, Wu and Smith, 1997]
 * Input atmospheric profiles in either altitude or pressure coordinates
-* Interfaces with other radiative transfer models (like [https://github.com/AER-RC/RRTM_LW/wiki](RRTM)), and as the forward model for inversion algorithms (e.g. [Tropospheric Emission Spectrometer (TES)](http://tes.jpl.nasa.gov/) and [Infrared Atmospheric Sounding Interferometer (IASI)](http://smsc.cnes.fr/IASI/))
+* Interfaces with other radiative transfer models (like [RRTM](https://github.com/AER-RC/RRTM_LW/wiki)), and as the forward model for inversion algorithms (e.g. [Tropospheric Emission Spectrometer (TES)](http://tes.jpl.nasa.gov/) and [Infrared Atmospheric Sounding Interferometer (IASI)](http://smsc.cnes.fr/IASI/))
