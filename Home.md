@@ -4,7 +4,7 @@
 
 LBLRTM (Line-By-Line Radiative Transfer Model) is an accurate line-by-line model that is efficient and highly flexible. LBLRTM attributes provide spectral radiance calculations with accuracies consistent with the measurements against which they are validated and with computational times that greatly facilitate the application of the line-by-line approach to current radiative transfer applications.  LBLRTM's heritage is in FASCODE [Clough *et al.*, 1981, 1992].
 
-LBLRTM inputs are obtained by running the [LNFL](https://github.com/AER-RC/LNFL) program with a [line file database](https://zenodo.org/record/4019086) for the spectral lines and cross sections for the heavy molecules.  LBLRTM solar inputs are obtained by running the [solar source function](http://rtweb.aer.com/solar_description.html) program.
+LBLRTM inputs are obtained by running the [LNFL](https://github.com/AER-RC/LNFL) program with a [line file database](https://zenodo.org/record/4019086) for the spectral lines and cross sections for the heavy molecules.  LBLRTM solar inputs are obtained by running the [solar source function](https://github.com/AER-RC/solar-source-function/wiki) program.
 
 ## Important LBLRTM Attributes
 
@@ -22,4 +22,4 @@ LBLRTM inputs are obtained by running the [LNFL](https://github.com/AER-RC/LNFL)
 * FFT instrument function with a choice of 9 apodization functions
 * Includes a realistic spectral sea surface emissivity model in the infrared [Masuda, _et. al._, 1988, Wu and Smith, 1997]
 * Input atmospheric profiles in either altitude or pressure coordinates
-* Interfaces with other radiative transfer models (like [http://rtweb.aer.com/rrtm_description.html](RRTM)), and as the forward model for inversion algorithms (e.g. [Tropospheric Emission Spectrometer (TES)](http://tes.jpl.nasa.gov/) and [Infrared Atmospheric Sounding Interferometer (IASI)](http://smsc.cnes.fr/IASI/))
+* Interfaces with other radiative transfer models (like [https://github.com/AER-RC/RRTM_LW/wiki](RRTM)), and as the forward model for inversion algorithms (e.g. [Tropospheric Emission Spectrometer (TES)](http://tes.jpl.nasa.gov/) and [Infrared Atmospheric Sounding Interferometer (IASI)](http://smsc.cnes.fr/IASI/))
