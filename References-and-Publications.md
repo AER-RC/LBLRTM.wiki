@@ -42,6 +42,8 @@
 
 * Feldman, D.R., P.J. Gero,W.D. Collins, M.S. Torn,E.J.Mlawer,T.R. Shippert, Observational Determination of Surface Radiative Forcing by CO2 from 2000 to 2010, Nature, 519, 339-343, doi:10.1038/nature14240, 2015. Han, Y., J.A. Shaw, J.H. Churnside, P.D. Brown, and S.A. Clough, Infrared spectral radiance measurements in the tropical Pacific atmosphere,  _J. Geophys. Res._, **102**, 4,353-4,356, 1997.
 
+* Iacono, M. J., J. S. Delamere, E. J. Mlawer, M. W. Shephard, S. A. Clough, and W. D. Collins (2008), Radiative forcing by long-lived greenhouse gases: Calculations with the AER radiative transfer models, _J. Geophys. Res._, **113**, D13103, doi:10.1029/2008JD009944.
+
 * Iacono, M.J., and S.A. Clough, Application of infrared interferometer spectrometer clear sky spectral radiance to investigation ofclimate variability, _J. Geophys. Res._, **101**, 29,439-29,460, 1996.
 
 * Mast, J. C., M. G. Mlynczak, R. P. Cageao, D. P. Kratz, H. Latvakoski, D. G. Johnson, D. D. Turner, and E. J. Mlawer., Measurements of downwelling far-infrared radiance during the RHUBC-II campaign at Cerro Toco, Chile and comparisons with line-by-line radiative transfer calculations. _J. Quant. Spectr. Rad. Trans._, **198**, 25-39, https://doi.org/10.1016/j.jqsrt.2017.04.028, 2017.
