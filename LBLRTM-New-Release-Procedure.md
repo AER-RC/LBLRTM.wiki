@@ -33,8 +33,8 @@ git push origin master
 5. In repositories that are dependent on LBLRTM, point the LBLRTM submodule `HEAD` to the newest release:
 
 ```
-git clone --recursive git@github.com:AER-RC/mt-ckd.git
-cd mt-ckd/LBLRTM
+git clone --recursive git@github.com:AER-RC/MT_CKD.git
+cd MT_CKD/LBLRTM
 git checkout v12.10
 git commit -a -m 'updated LBL to v12.10'
 cd ..
