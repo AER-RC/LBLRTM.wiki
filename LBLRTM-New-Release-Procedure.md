@@ -85,3 +85,5 @@ export INTEL_LICENSE_FILE=27009@lex-smtp-auth
 ```
 
 Defining the `PATH` as directed places `pgf90` and `ifort` compiler executables available on the AER NAS in the user path. Exporting the `INTEL_LICENSE_FILE` may not be necessary on AER systems (but it is in `cron` jobs).
+
+Note that `RC_update.csh` is in [version control](https://github.com/AER-RC/common/blob/master/RC_update.csh).
