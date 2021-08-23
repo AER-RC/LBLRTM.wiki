@@ -64,11 +64,24 @@ The R&C group does **not** have write permissions to this directory or its subdi
 
 9. build local version (automated every Sunday evening)
 
-Pre-built executable can be helpful to the R&C group so users can just use their paths on AER Linux servers rather than building their own. These are called the "local versions." This step is automated every Sunday at midnight, but to manually perform it:
+Pre-built executable can be helpful to the R&C group so users can just use their paths on AER Linux servers rather than building their own. These are called the "local versions." This step is automated every Sunday at midnight with:
 
 ```
-/nas/ASR/rpernak/RC_releases/local_version_update/SVN_co_local.csh update >& /nas/ASR/rpernak/RC_releases/local_version_update/log_temp.txt
-mv "/nas/ASR/rpernak/RC_releases/local_version_update/log_SVN_co_local_"`date -u +%Y``date -u +%m``date -u +%d`".txt" /nas/ASR/rpernak/RC_releases/local_version_update/local_version_update_logs
+% hostname
+pluto.aer.com
+% crontab -l
+MAILTO=aer_lblrtm@aer.com
+PATH=/usr/lib64/qt-3.3/bin:/usr/kerberos/sbin:/usr/kerberos/bin:/opt/att/local/bin:/usr/local/bin:/usr/bin:/bin:/usr/local/grads/bin:/usr/local/ncarg/bin:/home/rpernak/bin:/nas/local/intel_2018/bin:/nas/local/pgi_15.3/linux86-64/15.3/bin:/nas/local/pgi/linux86-64/10.5/bin:.
+INTEL_LICENSE_FILE=27009@lex-smtp-auth
+00 00 * * 1 /nas/ASR/rpernak/RC_releases/common/RC_update.csh update
 ```
 
-`pgf90` must be in the user path for these builds to work, since Linux executables are compiled with the PGI FORTRAN compiler.
+so to manually perform it (in `bash` shell and assuming user has read permissions for `/nas/ASR/rpernak/RC_releases/common/RC_update.csh`):
+
+```
+export PATH=/usr/lib64/qt-3.3/bin:/usr/kerberos/sbin:/usr/kerberos/bin:/opt/att/local/bin:/usr/local/bin:/usr/bin:/bin:/usr/local/grads/bin:/usr/local/ncarg/bin:/home/rpernak/bin:/nas/local/intel_2018/bin:/nas/local/pgi_15.3/linux86-64/15.3/bin:/nas/local/pgi/linux86-64/10.5/bin:.
+export INTEL_LICENSE_FILE=27009@lex-smtp-auth
+/nas/ASR/rpernak/RC_releases/common/RC_update.csh update
+```
+
+Defining the `PATH` as directed places `pgf90` and `ifort` compiler executables available on the AER NAS in the user path. Exporting the `INTEL_LICENSE_FILE` may not be necessary on AER systems (but it is in `cron` jobs).
