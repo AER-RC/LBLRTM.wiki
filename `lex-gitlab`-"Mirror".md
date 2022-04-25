@@ -41,3 +41,29 @@ git checkout your_branch
 git commit -a -m 'initial commit to my branch'
 git push -u origin master
 ```
+
+Then create a [merge request](https://lex-gitlab.aer.com/RC/lblrtm/-/merge_requests). Maintainers of the repository take it from here.
+
+# Merging With GitHub (Maintainers Only)
+
+We should ensure clarity between the private (`lex-gitlab`) and public (GitHub) repositories, which I will refer to as the remote `mirror` and remote `origin`, respectively:
+
+> % pwd
+>
+> /rd47/scratch/RC/lblrtm-mirror
+>
+> % git remote -v
+>
+> origin	git@lex-gitlab.aer.com:RC/lblrtm.git (fetch)
+>
+> origin	git@lex-gitlab.aer.com:RC/lblrtm.git (push)
+>
+> % git remote rename origin mirror
+>
+> % git remote add origin git@github.com:AER-RC/LBLRTM.git
+>
+
+Now a test branch to verify this works:
+
+```
+```
