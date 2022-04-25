@@ -1,6 +1,6 @@
 # Mirror Initialization
 
-For internal development, we wanted a private repository. GitHub doesn't allow accessibility levels to change between branches **or** forks, so to have something completely private, I've mirrored this repository as of commit 96bd498d881f32b5c64d50c65d5cc13ef21c854f to AER's internal Gitlab server `lex-gitlab` with:
+For internal development, we wanted a private repository. GitHub doesn't allow accessibility levels to change between branches **or** forks, so to have something completely private, I've mirrored this repository as of [commit 96bd498](https://github.com/AER-RC/LBLRTM/commit/96bd498d881f32b5c64d50c65d5cc13ef21c854f) to AER's internal Gitlab server `lex-gitlab` with:
 
 ```
 % pwd
