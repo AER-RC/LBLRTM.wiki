@@ -66,4 +66,14 @@ We should ensure clarity between the private (`lex-gitlab`) and public (GitHub) 
 Now a test branch to verify this works:
 
 ```
+git checkout v12.11
+git branch rp_test
+git checkout rp_test
+touch test.txt
+git add test.txt 
+git commit -a -m 'test merge between mirror and original'
+git push mirror rp_test
+git push origin rp_test
 ```
+
+Note we can `push` the branch to both remotes (Gitlab and GitHub), so similar procedures can be followed for branches developed in [Development in Mirror](https://github.com/AER-RC/LBLRTM/wiki/%60lex-gitlab%60-%22Mirror%22)
