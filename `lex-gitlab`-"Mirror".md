@@ -21,13 +21,16 @@ Since LBLRTM has submodules associated with it, and those submodules are publicl
 
 ```
 git clone git@lex-gitlab.aer.com:RC/lblrtm.git lblrtm-mirror # NO RECURSIVE KEYWORD
-cd lblrtm-mirror/aer_rt_utils
+cd lblrtm-mirror
+rmdir aer_rt_utils cross-sections
 git clone git@github.com:AER-RC/aer_rt_utils.git
-cd ../cross-sections
 git clone git@github.com:AER-RC/cross-sections.git
+git checkout v12.11
 ```
 
 note: the `--recursive` keyword is not used here. it can be, but the clone will return an error after checking out the core LBL code.
+
+also note we are NOT working with the `master` branch. users should checkout the the latest version of LBL as of this writing, which is `v12.11`
 
 then for developing:
 
