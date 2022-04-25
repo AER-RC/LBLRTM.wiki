@@ -52,7 +52,9 @@ Then create a [merge request](https://lex-gitlab.aer.com/RC/lblrtm/-/merge_reque
 
 # Merging With GitHub (Maintainers Only)
 
-We should ensure clarity between the private (`lex-gitlab`) and public (GitHub) repositories, which I will refer to as the remote `mirror` and remote `origin`, respectively:
+The merge request created in [the previous section](https://github.com/AER-RC/LBLRTM/wiki/%60lex-gitlab%60-%22Mirror%22#development-in-mirror) will likely not be a merge of the development branch onto the `master` branch of the mirror. Rather, the branch probably should be pushed to the GitHub original.
+
+First, we should ensure clarity between the private (`lex-gitlab`) and public (GitHub) repositories, which I will refer to as the remote `mirror` and remote `origin`, respectively:
 
 > % pwd
 >
