@@ -15,6 +15,16 @@ origin	git@github.com:AER-RC/LBLRTM.git (push)
 
 note: i have not used the [Gitlab-recommended](https://docs.gitlab.com/ee/user/project/repository/mirror/) (and much simpler) web interface to mirror. i was not successful with that initially.
 
+from Slack:
+
+> @Karen @eli this was harder than i realized. GitHub will not allow one to change "visibility" of a repository that one forks -- i.e., since our LBLRTM repo in GitHub is publicly available, so are any forks of it. i've abandoned this plan.
+>
+> instead, i've migrated what is currently in GitHub to our AER internal Gitlab server so only AER employees see it, and more specifically only our RC group in Gitlab have access. everyone in the RC Gitlab group has at least developer permissions. Igor and I have maintainer privileges, meaning we are the only ones that can change master in Gitlab. it looks like ALL AER-RC members on GitHub are owners and thus can change master there -- i don't recall allowing this. i can try to downgrade permissions if that is desireable.
+>
+> i have started issue tracking, which you can view in the Gitlab board. I don't think Eli will have access but Karen can have a look and suggest any additions. you'll see that the Gitlab migration takes care of one issue (the "Overarching" goal of having a "Local version" in which we can develop), and i also tagged the current master branch with a tag/release of v12.12 and a branch of UMinn_v12.12
+>
+> i've documented what i've done so far with the migration in a Wiki page and issue tracking
+
 # Branches vs. Tags
 
 Branches and Tags should not be named identically (e.g., a `v12.12` tag and branch cannot co-exist). Please use branches for _development_ and tags for _releases_. Naming conventions should be `v*.*` for tags (major.minor), and branches are more free-form (e.g., `pernak_v12.13_dev`).
