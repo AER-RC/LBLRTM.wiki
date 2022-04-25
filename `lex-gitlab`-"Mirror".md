@@ -19,6 +19,8 @@ note: i have not used the [Gitlab-recommended](https://docs.gitlab.com/ee/user/p
 
 Branches and Tags should not be named identically (e.g., a `v12.12` tag and branch cannot co-exist). Please use branches for _development_ and tags for _releases_. Naming conventions should be `v*.*` for tags (major.minor), and branches are more free-form (e.g., `pernak_v12.13_dev`).
 
+Since developers cannot push branches to `master`, they need not concern themselves with tags. Maintainers are responsible for releases.
+
 # Development in Mirror
 
 Since LBLRTM has submodules associated with it, and those submodules are publicly available in GitHub, and `.gitmodules` does not specify a URL (I had to do this to allow SSH and HTTPS cloning), the submodule update is a little clunky. It requires a clone of each submodule after cloning the entire repository:
