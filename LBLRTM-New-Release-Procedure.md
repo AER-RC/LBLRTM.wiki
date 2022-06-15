@@ -7,7 +7,7 @@ git clone --recursive git@github.com:AER-RC/LBLRTM.git
 cd LBLRTM
 git branch v12.10
 git checkout v12.10
-... (copy over modified files)
+... (copy over modified files -- which should include the README.md file)
 git commit -a -m 'code changes for LBLRTM v12.10'
 git push origin v12.10
 ```
@@ -28,9 +28,7 @@ git push origin master
 
 3. Update Wiki pages (certainly [What's New](https://github.com/AER-RC/LBLRTM/wiki/What's-New), possibly others like [References and Publications](https://github.com/AER-RC/LBLRTM/wiki/References-and-Publications))
 
-4. update `README.md` files ([Cloning the Latest Release](https://github.com/AER-RC/LBLRTM#cloning-the-latest-release-) section and anything else that might refer to previous release)
-
-5. In repositories that are dependent on LBLRTM, point the LBLRTM submodule `HEAD` to the newest release:
+4. In repositories that are dependent on LBLRTM, point the LBLRTM submodule `HEAD` to the newest release:
 
 ```
 git clone --recursive git@github.com:AER-RC/MT_CKD.git
@@ -41,9 +39,9 @@ cd ..
 git commit LBLRTM 'updated LBLRTM submodule'
 ```
 
-6. GitHub package (Docker image, is the option for new packages not available anymore??)
+5. GitHub package (Docker image, is the option for new packages not available anymore??)
 
-7. Download Release/Tag into `/nas/project/rc_static/models/aer_lblrtm/` or model of interest
+6. Download Release/Tag into `/nas/project/rc_static/models/aer_lblrtm/` or model of interest
 
 ```
 mkdir lblrtm_v12.10
@@ -53,7 +51,7 @@ tar xvf lblrtm_v12.10.tar.gz
 mv LBLRTM-12.10/ lblrtm
 ```
 
-8. pull release into local version (automated every Sunday evening)
+7. pull release into local version (automated every Sunday evening)
 
 ```
 cd /nas/project/rc/rc1/lblrtm_local_version
@@ -62,7 +60,7 @@ git pull
 
 The R&C group does **not** have write permissions to this directory or its subdirectories. This clone is **not** intended for development and is only available for reference and common builds of the models (see the next step). Currently, only @pernak18 has writer permissions in the directory, and a `cron` job automates the update every Sunday at midnight.
 
-9. build local version (automated every Sunday evening)
+8. build local version (automated every Sunday evening)
 
 Pre-built executable can be helpful to the R&C group so users can just use their paths on AER Linux servers rather than building their own. These are called the "local versions." This step is automated every Sunday at midnight with:
 
