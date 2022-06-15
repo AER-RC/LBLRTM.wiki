@@ -7,7 +7,7 @@ git clone --recursive git@github.com:AER-RC/LBLRTM.git
 cd LBLRTM
 git branch v12.10
 git checkout v12.10
-... (copy over modified files -- which should include the README.md file)
+... (copy over modified files -- which should include the README.md and make_lblrtm files)
 git commit -a -m 'code changes for LBLRTM v12.10'
 git push origin v12.10
 ```
