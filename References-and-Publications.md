@@ -20,6 +20,9 @@
 * Shephard, M.W., S.A. Clough, V.H. Payne, W. L. Smith, S. Kireev, and K. E. Cady-Pereira, Performance of the line-by-line radiative transfer model (LBLRTM) for temperature and species retrievals: IASI case studies from JAIVEx, _Atmos. Chem. Phys._, **9**, 7397-7417, 2009.
 
 # MT_CKD Water Vapor Continuum References
+
+* Mlawer, E. J., K.E. Cady-Pereira, J. Mascio, I.E. Gordon, The inclusion of the MT_CKD water vapor continuum model in the HITRAN molecular spectroscopic database, J. Quant. Spectrosc. Radiat. Transfer 306, 108645, 2023
+
 * Mlawer, E. J., V. H. Payne, J.-L. Moncet, J. S. Delamere, M. J. Alvarado and D. D. Tobin, Development and recent evaluation of the MT_CKD model of continuum absorption, _Phil. Trans. Roy. Soc. A_, **370**, 1-37, doi:10.1098:rsta.2011.0295, 2012.
 
 * Mlawer, E. J., D. D. Turner, S. N. Paine, L. Palchetti, G. Bianchini, V. H. Payne, K. E. Cady-Pereira, R .L. Pernak, M. J. Alvarado, D. Gombos, J. S. Delamere, M. G. Mlynczak, and J. C. Mast, Analysis of water vapor absorption in the far-infrared and submillimeter regions using surface radiometric measurements from extremely dry locations, _J. Geophys. Res._, **124**, 8134-8160, doi:10.1029/2018JD029508, 2019
