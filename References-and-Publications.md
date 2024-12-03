@@ -1,3 +1,6 @@
+# Software Reference
+LBLRTM. (1991). Line-By-Line Radiative Transfer Model. Developed by S.A. Clough [Software]. Atmospheric and Environmental Research, Radiation and Climate Group. Retrieved from https://github.com/AER-RC/LBLRTM
+
 # Principal References
 * Clough, S. A., M. W. Shephard, E. J. Mlawer, J. S. Delamere, M. J. Iacono, K. Cady-Pereira, S. Boukabara, and P. D. Brown, Atmospheric radiative transfer modeling: a summary of the AER codes, Short Communication, _J. Quant. Spectrosc. Radiat. Transfer_, **91**, 233-244, 2005.
 * Clough, S.A., M.J. Iacono, and J.-L. Moncet, Line-by-line calculation of atmospheric fluxes and cooling rates:Application to water vapor. _J. Geophys. Res._, **97**, 15761-15785, 1992.
